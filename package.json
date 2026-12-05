@@ -1,0 +1,13 @@
+{
+  "name": "primebot-english",
+  "version": "1.0.0",
+  "private": true,
+  "description": "PrimeBot English static website for GoDaddy Node.js App",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

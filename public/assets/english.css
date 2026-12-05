@@ -1,0 +1,110 @@
+html {
+  font-family: Inter, "Helvetica Neue", Helvetica, Arial, sans-serif;
+}
+
+body,
+input,
+select,
+textarea,
+button {
+  font-family: Inter, "Helvetica Neue", Helvetica, Arial, sans-serif;
+}
+
+.english-logo {
+  display: inline-block;
+  color: #111;
+  font-size: 30px;
+  font-weight: 750;
+  line-height: 1;
+  letter-spacing: -1.5px;
+  white-space: nowrap;
+}
+
+.english-logo-footer {
+  color: #fff;
+  font-size: 34px;
+}
+
+.header_box .english-logo {
+  min-width: 140px;
+}
+
+header .header_box .center_box .column_left .logo_box .logo {
+  max-width: none;
+}
+
+header .header_box .center_box .column_left {
+  gap: 32px;
+}
+
+header .header_box .center_box .item_box {
+  gap: 24px;
+}
+
+header .header_box .center_box .item_box .item .one {
+  font-size: 14px;
+}
+
+.header_box .item_box .one,
+.m_header_box .menu_word {
+  letter-spacing: -0.1px;
+}
+
+.header_box .Secondary_Navigation {
+  min-width: 190px;
+}
+
+.header_box .Secondary_Navigation .tOne {
+  white-space: nowrap;
+}
+
+.idx_homeCon1 .t2,
+.idx_homeCon2 .t2,
+.idx_homeCon4 .t2,
+.idx_homeCon5 .t2 {
+  letter-spacing: -1px;
+}
+
+.local-form-status {
+  display: none;
+  margin-top: 18px;
+  color: inherit;
+  font-size: 15px;
+  line-height: 1.6;
+}
+
+.local-form-status.active {
+  display: block;
+}
+
+.local-form-status.error {
+  color: #c4392f;
+}
+
+@media (max-width: 1200px) and (min-width: 761px) {
+  .header_box .english-logo {
+    min-width: 118px;
+    font-size: 25px;
+  }
+
+  .header_box .item_box .one {
+    font-size: 13px;
+  }
+}
+
+@media (max-width: 760px) {
+  .english-logo {
+    font-size: 25px;
+  }
+
+  .english-logo-footer {
+    font-size: 30px;
+  }
+
+  .idx_homeCon1 .t2,
+  .idx_homeCon2 .t2,
+  .idx_homeCon4 .t2,
+  .idx_homeCon5 .t2 {
+    letter-spacing: -0.4px;
+  }
+}
