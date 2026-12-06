@@ -32,7 +32,7 @@ function header(path) {
   return `<a class="skip-link" href="#main">Skip to main content</a>
   <header class="site-header" data-header>
     <div class="nav-wrap container-wide">
-      <a class="wordmark" href="/" aria-label="PrimeBot Australia home">PrimeBot<span>AUSTRALIA</span></a>
+      <a class="wordmark" href="/" aria-label="PrimeBot Australia home">PrimeBot</a>
       <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Open navigation" data-nav-toggle>${icon("menu", "menu-open")}${icon("close", "menu-close")}</button>
       <nav class="site-nav" id="site-nav" aria-label="Main navigation" data-nav>
         <div class="nav-products">
@@ -60,7 +60,7 @@ function footer() {
     </div>
     <div class="container footer-grid">
       <div class="footer-brand">
-        <a class="wordmark wordmark-light" href="/">PrimeBot<span>AUSTRALIA</span></a>
+        <a class="wordmark wordmark-light" href="/">PrimeBot</a>
         <p>Personal robots for creativity, learning and everyday exploration.</p>
         <a href="mailto:service@primebot.com.au">${icon("mail")} service@primebot.com.au</a>
         <p class="footer-address">${icon("pin")} 1297A Nepean Hwy,<br>Cheltenham VIC, Australia<br><small>Visits by appointment</small></p>

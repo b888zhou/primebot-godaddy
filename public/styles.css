@@ -60,7 +60,6 @@ svg.icon { width: 22px; height: 22px; flex: 0 0 auto; }
 .site-header { position: sticky; z-index: 100; top: 0; border-bottom: 1px solid rgba(17, 19, 21, .08); background: rgba(255, 255, 255, .92); backdrop-filter: blur(18px); }
 .nav-wrap { display: flex; height: 82px; align-items: center; justify-content: space-between; }
 .wordmark { display: inline-flex; align-items: flex-end; gap: 10px; font-size: 2rem; line-height: 1; font-weight: 800; letter-spacing: -.075em; }
-.wordmark span { margin-bottom: 2px; color: #6b7176; font-size: .5rem; font-weight: 700; letter-spacing: .16em; }
 .site-nav { display: flex; align-items: center; gap: 34px; }
 .site-nav > a:not(.button), .nav-dropdown-toggle { position: relative; padding: 28px 0; border: 0; background: transparent; font-size: .86rem; font-weight: 550; }
 .site-nav > a:not(.button)::after, .nav-dropdown-toggle::after { content: ""; position: absolute; right: 0; bottom: 19px; left: 0; height: 2px; background: var(--ink); transform: scaleX(0); transition: transform .2s; }
@@ -314,7 +313,6 @@ button[disabled] { opacity: .55; cursor: wait; transform: none; }
 .footer-grid > div:not(.footer-brand) a { margin-bottom: 12px; color: #a9b3b8; font-size: .78rem; }
 .footer-grid a:hover { color: var(--accent); }
 .wordmark-light { color: #fff; }
-.wordmark-light span { color: #a3afb5; }
 .footer-brand > p { max-width: 280px; margin: 24px 0; color: #97a4aa; font-size: .8rem; }
 .footer-brand > a:not(.wordmark) { display: flex; align-items: center; gap: 10px; color: #d4dcdf; font-size: .75rem; }
 .footer-brand .icon { width: 18px; }
