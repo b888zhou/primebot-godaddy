@@ -1,0 +1,13 @@
+services:
+  web:
+    build: .
+    ports:
+      - "${HOST_PORT:-3000}:3000"
+    environment:
+      PUBLIC_ORIGIN: ${PUBLIC_ORIGIN:-http://localhost:3000}
+    volumes:
+      - primebot-data:/app/data
+    restart: unless-stopped
+
+volumes:
+  primebot-data:

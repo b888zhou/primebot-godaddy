@@ -1,0 +1,6 @@
+.cache
+.git
+.DS_Store
+data/*.jsonl
+node_modules
+npm-debug.log

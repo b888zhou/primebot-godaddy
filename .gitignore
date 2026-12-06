@@ -1,0 +1,4 @@
+.cache/
+.DS_Store
+data/*.jsonl
+node_modules/

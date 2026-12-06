@@ -1,13 +1,15 @@
 {
-  "name": "primebot-english",
-  "version": "1.0.0",
+  "name": "primebot-australia",
+  "version": "2.0.0",
   "private": true,
-  "description": "PrimeBot English static website for GoDaddy Node.js App",
+  "description": "PrimeBot Australia website, localised for Australian customers",
   "main": "app.js",
   "scripts": {
-    "start": "node app.js"
+    "start": "node app.js",
+    "dev": "node --watch app.js",
+    "check": "node --check app.js && node --check server.js && node --check src/layout.js && node --check src/pages.js && node --check public/app.js"
   },
   "engines": {
-    "node": ">=18"
+    "node": ">=20"
   }
 }
